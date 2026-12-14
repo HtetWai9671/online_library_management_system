@@ -1,0 +1,11 @@
+# Compiled class files
+bin/
+*.class
+
+# macOS
+.DS_Store
+
+# Eclipse
+.settings/
+.classpath
+.project
